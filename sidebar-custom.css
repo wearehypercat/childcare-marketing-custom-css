@@ -1,0 +1,1344 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   CHILDCARE MARKETING - COMPLETE CUSTOM CSS
+   All @import statements MUST be at the top of the file
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   FONT IMPORTS
+   ───────────────────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   EXTERNAL THEME IMPORTS
+   ───────────────────────────────────────────────────────────────────────────── */
+/* ThemeBuilder CSS */
+@import url("https://builder.themarketerstoolkit.com/api/dynamic-css?agencyId=ezkbcip");
+
+/* GHL Login Theme D v2 */
+/* Copyright The Marketer's Toolkit, 2021. Please do not use without permission */
+/* TheMarketersToolkit.com */
+@import url('https://msg.everypages.com/ghl-login/logintheme-d.css');
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   LOGIN THEME CSS VARIABLES
+   ═══════════════════════════════════════════════════════════════════════════ */
+:root {
+  --main-font: 'Poppins', sans-serif;
+  --main-body-bg: #000000;
+  --main-body-image: url('https://storage.googleapis.com/msgsndr/jzeyKNLCk9mphaOs5ORD/media/6894b34bdab3550e31172a31.png');
+  --main-login-bg: #ffffff;
+  --login-logo-width: 200px;
+  --login-logo-height: 75px;
+  --login-logo: url('https://storage.googleapis.com/msgsndr/jzeyKNLCk9mphaOs5ORD/media/68946b7c297c8673e7935068.png');
+  --login-heading-color: #008cf4;
+  --login-input-color: #333333;
+  --login-input-bg: transparent;
+  --login-input-border: #cccccc;
+  --login-error-color: #e72a2e;
+  --login-forgot-pass-color: #333333;
+  --login-button-bg: #008cf4;
+  --login-button-color: #ffffff;
+  --login-button-hover-bg: #b9e43e;
+  --login-button-hover-color: #ffffff;
+  --login-foot-note-color: #333333;
+  --login-foot-note-link-color: #008cf4;
+  /* Extra Footer and/or Header instructions. Leave blank for none. */
+  --header-note: 'Having trouble logging in or resetting your password? Contact support@goflourish.co';
+  --header-note-color: #333333;
+  --footer-note: 'Having trouble logging in or resetting your password? Contact support@goflourish.co';
+  --footer-note-color: #333333;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   CUSTOM SIDEBAR STYLES - Childcare Marketing
+   (Placed after external imports to ensure proper override)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   MAIN SIDEBAR CONTAINER
+   ───────────────────────────────────────────────────────────────────────────── */
+.lead-connector {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  background: linear-gradient(180deg,
+    #3b5998 0%,      /* Brighter blue */
+    #4a6fb5 35%,     /* Vibrant mid blue */
+    #3d6299 70%,     /* Clear ocean blue */
+    #2d4a7c 100%     /* Rich navy */
+  ) !important;
+  box-shadow:
+    4px 0 24px rgba(0, 0, 0, 0.12),
+    inset -1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Sidebar navigation sections */
+.hl_nav-header,
+.hl_nav-header-without-footer,
+.hl_nav-settings {
+  overflow-y: auto !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   AGENCY LOGO AREA
+   ───────────────────────────────────────────────────────────────────────────── */
+.agency-logo-container {
+  padding: 0.5rem !important;
+  margin-bottom: 0.75rem !important;
+  position: relative;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.agency-logo-container::after {
+  content: '';
+  position: absolute;
+  bottom: -0.25rem;
+  left: 0.75rem;
+  right: 0.75rem;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 100%
+  );
+}
+
+.agency-logo {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.agency-logo:hover {
+  transform: scale(1.02);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25));
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LOCATION SWITCHER
+   ───────────────────────────────────────────────────────────────────────────── */
+#location-switcher-sidbar-v2 {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  padding: 0.625rem 0.75rem !important;
+  margin: 0 0.75rem 1rem 0.75rem !important;
+  transition: all 0.25s ease !important;
+}
+
+#location-switcher-sidbar-v2:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LOCATION SWITCHER DROPDOWN (FLOATING PANEL)
+   Style the dropdown when it appears - this is rendered by the platform
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Override the lead-connector class ONLY inside the dropdown */
+#location-list-containrer.lead-connector,
+.hl_v2-location_switcher #location-list-containrer.lead-connector,
+.hl_v2-location_switcher #location-list-containrer {
+  background: #ffffff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* Dropdown container styling */
+.hl_v2-location_switcher {
+  background: #ffffff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Location list */
+.hl_v2-location_switcher #location-list {
+  background: #ffffff !important;
+}
+
+/* Search area in dropdown */
+.hl_v2-location_switcher .search-area input {
+  background: #ffffff !important;
+  color: #374151 !important;
+}
+
+/* Switch to Agency View button */
+#switcher-agency-switch {
+  color: #3b82f6 !important;
+  background: #ffffff !important;
+}
+
+/* Account items in dropdown */
+.hl_v2-location_switcher .hl_account {
+  color: #374151 !important;
+  background: #ffffff !important;
+}
+
+.hl_v2-location_switcher .hl_account:hover {
+  background: #f3f4f6 !important;
+}
+
+.hl_v2-location_switcher .hl_account.active {
+  background: #eff6ff !important;
+}
+
+/* Location title text */
+.hl_v2-location_switcher .hl_location-title {
+  color: #111827 !important;
+}
+
+/* Location address text */
+.hl_v2-location_switcher .hl_text-overflow {
+  color: #6b7280 !important;
+}
+
+/* Section headings (ALL ACCOUNTS, etc) */
+.hl_v2-location_switcher .hl_swicher-heading {
+  color: #9ca3af !important;
+  background: #ffffff !important;
+}
+
+.hl_location_icon rect {
+  fill: rgba(255, 255, 255, 0.2) !important;
+}
+
+.hl_location_icon path {
+  stroke: #ffffff !important;
+}
+
+.hl_location_icon {
+  color: #ffffff !important;
+}
+
+.hl_switcher-loc-name {
+  font-weight: 600 !important;
+  font-size: 0.8125rem !important;
+  color: #ffffff !important;
+  letter-spacing: 0.01em;
+}
+
+.hl_switcher-loc-city {
+  font-size: 0.6875rem !important;
+  color: #ffffff !important;
+  letter-spacing: 0.02em;
+}
+
+.switcher-caret-holder {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px !important;
+  padding: 0.25rem !important;
+}
+
+.switcher-caret-holder i {
+  font-size: 0.5rem !important;
+  color: #ffffff !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SEARCH BAR
+   ───────────────────────────────────────────────────────────────────────────── */
+#globalSearchOpener {
+  background: rgba(0, 0, 0, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 10px !important;
+  padding: 0.5rem 0.75rem !important;
+  transition: all 0.25s ease !important;
+}
+
+#globalSearchOpener:hover {
+  background: rgba(0, 0, 0, 0.28) !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.search-icon {
+  color: #ffffff !important;
+  transition: color 0.2s ease;
+}
+
+#globalSearchOpener:hover .search-icon {
+  color: #ffffff !important;
+}
+
+.search-placeholder {
+  color: #ffffff !important;
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+}
+
+.search-shortcut {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  font-weight: 500 !important;
+  padding: 0.125rem 0.375rem !important;
+  border-radius: 4px !important;
+}
+
+#quickActions {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease;
+}
+
+#quickActions:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   NAVIGATION ITEMS
+   ───────────────────────────────────────────────────────────────────────────── */
+.hl_nav-header nav a,
+.hl_nav-header-without-footer nav a,
+.hl_nav-header nav .mkt-menu-list,
+.hl_nav-header-without-footer nav .mkt-menu-list,
+.hl_nav-settings nav a {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  color: #ffffff !important;
+  padding: 0.5rem 0.75rem !important;
+  margin: 0.0625rem 0.5rem !important;
+  border-radius: 8px !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Subtle left border indicator */
+.hl_nav-header nav a::before,
+.hl_nav-header-without-footer nav a::before,
+.hl_nav-header nav .mkt-menu-list::before,
+.hl_nav-header-without-footer nav .mkt-menu-list::before,
+.hl_nav-settings nav a::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+  border-radius: 0 2px 2px 0;
+  transition: height 0.25s ease;
+}
+
+/* Hover state */
+.hl_nav-header nav a:hover,
+.hl_nav-header-without-footer nav a:hover,
+.hl_nav-header nav .mkt-menu-list:hover,
+.hl_nav-header-without-footer nav .mkt-menu-list:hover,
+.hl_nav-settings nav a:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  /* Removed transform to prevent containing block issues with fixed dropdowns */
+}
+
+.hl_nav-header nav a:hover::before,
+.hl_nav-header-without-footer nav a:hover::before,
+.hl_nav-header nav .mkt-menu-list:hover::before,
+.hl_nav-header-without-footer nav .mkt-menu-list:hover::before,
+.hl_nav-settings nav a:hover::before {
+  height: 60%;
+}
+
+/* Active state - only exact matches */
+.hl_nav-header nav a.exact-active,
+.hl_nav-header-without-footer nav a.exact-active,
+.hl_nav-header nav a.router-link-exact-active,
+.hl_nav-header-without-footer nav a.router-link-exact-active,
+.hl_nav-header nav a[aria-current="page"],
+.hl_nav-header-without-footer nav a[aria-current="page"],
+.hl_nav-settings nav a.exact-active,
+.hl_nav-settings nav a.router-link-exact-active {
+  background: rgba(255, 255, 255, 0.18) !important;
+  background-color: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-weight: 600 !important;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Remove active styling from partial matches */
+.hl_nav-header nav a.active:not(.exact-active):not(.router-link-exact-active):not([aria-current="page"]),
+.hl_nav-header-without-footer nav a.active:not(.exact-active):not(.router-link-exact-active):not([aria-current="page"]) {
+  background: transparent !important;
+  box-shadow: none !important;
+  font-weight: 500 !important;
+}
+
+.hl_nav-header nav a.exact-active::before,
+.hl_nav-header-without-footer nav a.exact-active::before,
+.hl_nav-header nav a.router-link-exact-active::before,
+.hl_nav-header-without-footer nav a.router-link-exact-active::before {
+  height: 70%;
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+}
+
+/* Nav icons - Pure white */
+.hl_nav-header nav a img,
+.hl_nav-header-without-footer nav a img,
+.hl_nav-header nav .mkt-menu-list i,
+.hl_nav-header-without-footer nav .mkt-menu-list i,
+.hl_nav-settings nav a img {
+  opacity: 1 !important;
+  transition: all 0.2s ease;
+  filter: brightness(0) invert(1) !important;
+}
+
+.hl_nav-header nav a:hover img,
+.hl_nav-header-without-footer nav a:hover img,
+.hl_nav-header nav .mkt-menu-list:hover i,
+.hl_nav-header-without-footer nav .mkt-menu-list:hover i,
+.hl_nav-settings nav a:hover img,
+.hl_nav-header nav a.active img,
+.hl_nav-header-without-footer nav a.active img {
+  opacity: 1 !important;
+  filter: brightness(0) invert(1) !important;
+}
+
+/* Font Awesome icons styling - Pure white */
+.hl_nav-header nav .mkt-menu-list i,
+.hl_nav-header-without-footer nav .mkt-menu-list i,
+.hl_nav-header nav a i,
+.hl_nav-header-without-footer nav a i,
+.hl_nav-settings nav a i {
+  font-size: 1rem !important;
+  width: 1.25rem !important;
+  text-align: center !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.hl_nav-header nav .mkt-menu-list:hover i,
+.hl_nav-header-without-footer nav .mkt-menu-list:hover i,
+.hl_nav-header nav a:hover i,
+.hl_nav-header-without-footer nav a:hover i,
+.hl_nav-settings nav a:hover i {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* SVG icons - ensure white fill/stroke */
+.hl_nav-header nav a svg,
+.hl_nav-header-without-footer nav a svg,
+.hl_nav-header nav a img,
+.hl_nav-header-without-footer nav a img,
+.hl_nav-settings nav a svg,
+.hl_nav-settings nav a img {
+  filter: brightness(0) invert(1) !important;
+  opacity: 1 !important;
+}
+
+/* All nav text pure white */
+.hl_nav-header nav a span,
+.hl_nav-header-without-footer nav a span,
+.hl_nav-settings nav a span,
+.nav-title,
+.hl_nav-header nav a .nav-title,
+.hl_nav-header-without-footer nav a .nav-title {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DIVIDERS - Simple line separators only
+   ───────────────────────────────────────────────────────────────────────────── */
+.divider,
+.custom-divider,
+.hl_nav-header .divider,
+.hl_nav-header-without-footer .divider,
+.hl_nav-header nav .divider,
+.hl_nav-header-without-footer nav .divider {
+  margin: 0.5rem 0.75rem !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: transparent !important;
+  pointer-events: none !important;
+  cursor: default !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  max-height: 1px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+  overflow: hidden !important;
+}
+
+/* Hide all content inside dividers */
+.divider *,
+.custom-divider *,
+.divider p,
+.custom-divider p,
+.divider span,
+.custom-divider span {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+/* Ensure dividers never get any interactive styles */
+.divider:hover,
+.custom-divider:hover,
+.divider:focus,
+.custom-divider:focus,
+.divider:active,
+.custom-divider:active,
+.divider.active,
+.custom-divider.active,
+.divider::before,
+.custom-divider::before,
+.divider::after,
+.custom-divider::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  outline: none !important;
+  transform: none !important;
+  content: none !important;
+}
+
+/* Override default-bg-color inside sidebar */
+#sidebar-v2 .default-bg-color,
+.divider .default-bg-color,
+.custom-divider .default-bg-color {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   NOTIFICATION BADGES - Larger and bolder
+   ───────────────────────────────────────────────────────────────────────────── */
+.unread-counter,
+#unread_convo,
+.badge,
+.notification-badge,
+[class*="badge"],
+.hl_nav-header nav a .badge,
+.hl_nav-header-without-footer nav a .badge {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+  color: #ffffff !important;
+  font-size: 0.6875rem !important;
+  font-weight: 800 !important;
+  min-width: 1.375rem !important;
+  height: 1.375rem !important;
+  padding: 0 0.375rem !important;
+  border-radius: 8px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  line-height: 1 !important;
+  position: relative !important;
+  margin-left: auto !important;
+  letter-spacing: 0.02em !important;
+}
+
+/* Tasks notification badge */
+#sb_tasks .badge,
+#sb_tasks .unread-counter,
+[id*="task"] .badge {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.5) !important;
+}
+
+/* Subtle pulse animation - less aggressive */
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.unread-counter:not(:empty),
+#unread_convo:not(:empty) {
+  animation: subtle-pulse 3s ease-in-out infinite;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CUSTOM SCROLLBAR - Slim modern scrollbar for sidebar
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Firefox */
+.lead-connector,
+.hl_nav-header,
+.hl_nav-header-without-footer,
+.hl_nav-settings {
+  scrollbar-width: thin !important;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent !important;
+}
+
+/* Webkit (Chrome, Safari, Edge) */
+.lead-connector::-webkit-scrollbar,
+.hl_nav-header::-webkit-scrollbar,
+.hl_nav-header-without-footer::-webkit-scrollbar,
+.hl_nav-settings::-webkit-scrollbar {
+  width: 5px !important;
+}
+
+.lead-connector::-webkit-scrollbar-track,
+.hl_nav-header::-webkit-scrollbar-track,
+.hl_nav-header-without-footer::-webkit-scrollbar-track,
+.hl_nav-settings::-webkit-scrollbar-track {
+  background: transparent !important;
+  margin: 8px 0 !important;
+}
+
+.lead-connector::-webkit-scrollbar-thumb,
+.hl_nav-header::-webkit-scrollbar-thumb,
+.hl_nav-header-without-footer::-webkit-scrollbar-thumb,
+.hl_nav-settings::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-radius: 10px !important;
+  transition: background 0.2s ease !important;
+}
+
+.lead-connector::-webkit-scrollbar-thumb:hover,
+.hl_nav-header::-webkit-scrollbar-thumb:hover,
+.hl_nav-header-without-footer::-webkit-scrollbar-thumb:hover,
+.hl_nav-settings::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SETTINGS NAV (BOTTOM) - Sticky with solid background
+   ───────────────────────────────────────────────────────────────────────────── */
+.hl_nav-settings {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+  background: #2d4a7c !important;
+  flex-shrink: 0 !important;
+  margin-top: auto !important;
+  position: sticky !important;
+  bottom: 0 !important;
+  z-index: 10 !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+.hl_nav-settings nav {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  overflow-x: hidden !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   NAV TITLE TEXT
+   ───────────────────────────────────────────────────────────────────────────── */
+.nav-title {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.015em !important;
+  color: #ffffff !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   RESPONSIVE ADJUSTMENTS
+   ───────────────────────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .lead-connector {
+    background: linear-gradient(180deg,
+      #3b5998 0%,
+      #3d6299 100%
+    ) !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   HIDE SIDEBAR MENU ITEMS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Hide Launchpad from sidebar */
+#sb_launchpad,
+a[href*="launchpad"],
+a[href*="Launchpad"],
+.hl_nav-header nav a[href*="launchpad"],
+.hl_nav-header-without-footer nav a[href*="launchpad"],
+[data-menu-id="launchpad"],
+[data-menu-item="launchpad"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   TOP HEADER BAR STYLES - Premium Design (Matching Sidebar)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Main header container - Matching sidebar gradient */
+#app div > .container-fluid,
+.hl_header--wrapper .container-fluid,
+header .container-fluid,
+.container-fluid.\!justify-end {
+  background: linear-gradient(90deg,
+    #3b5998 0%,      /* Brighter blue - matching sidebar */
+    #4a6fb5 35%,     /* Vibrant mid blue */
+    #3d6299 70%,     /* Clear ocean blue */
+    #2d4a7c 100%     /* Rich navy */
+  ) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.05) !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  padding: 0.625rem 1.25rem !important;
+  position: relative !important;
+  min-height: 52px !important;
+}
+
+/* Subtle shimmer overlay for premium feel */
+#app div > .container-fluid::before,
+.hl_header--wrapper .container-fluid::before,
+header .container-fluid::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.02) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Header controls container */
+.hl_header--controls {
+  gap: 0.5rem !important;
+  align-items: center !important;
+  display: flex !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   HEADER BUTTONS - Matching Sidebar Style
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Base button styling - semi-transparent white background like sidebar items */
+.hl_header--controls .btn-circle,
+.hl_header--controls a.btn,
+#hl_header--copilot-icon,
+#hl_header--help-icon,
+#recent_activities-toggle,
+#canny_logs-toggle {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: #ffffff !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 10px !important;
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+}
+
+/* Subtle left border indicator on hover - matching sidebar nav items */
+.hl_header--controls .btn-circle::before,
+.hl_header--controls a.btn::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 0;
+  background: #ffffff;
+  border-radius: 0 2px 2px 0;
+  transition: height 0.25s ease;
+}
+
+/* Remove ::after pseudo-elements */
+.hl_header--controls .btn-circle::after,
+.hl_header--controls a.btn::after,
+#hl_header--copilot-icon::after,
+#hl_header--help-icon::after,
+#canny_logs-toggle::after {
+  display: none !important;
+  content: none !important;
+}
+
+.hl_header--controls .btn-circle:hover,
+.hl_header--controls a.btn:hover,
+#hl_header--copilot-icon:hover,
+#hl_header--help-icon:hover,
+#canny_logs-toggle:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
+}
+
+.hl_header--controls .btn-circle:hover::before,
+.hl_header--controls a.btn:hover::before {
+  height: 50%;
+}
+
+/* Active/pressed state */
+.hl_header--controls .btn-circle:active,
+.hl_header--controls a.btn:active {
+  transform: scale(0.97) !important;
+  box-shadow: 
+    0 1px 4px rgba(0, 0, 0, 0.15),
+    inset 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   ALL HEADER ICONS - Pure White, Consistent Size
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Font Awesome icons - matching sidebar icon style */
+.hl_header--controls .btn-circle i,
+.hl_header--controls a.btn i,
+#hl_header--help-icon i,
+#canny_logs-toggle i,
+#recent_activities-toggle i {
+  color: #ffffff !important;
+  font-size: 1rem !important;
+  line-height: 1 !important;
+  width: 1.25rem !important;
+  text-align: center !important;
+  opacity: 1 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* SVG icons - pure white fill/stroke */
+.hl_header--controls .btn-circle svg,
+.hl_header--controls a.btn svg,
+#hl_header--copilot-icon svg,
+#template-power-dialer button svg {
+  width: 18px !important;
+  height: 18px !important;
+  opacity: 1 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Icon hover - subtle enhancement */
+.hl_header--controls .btn-circle:hover i,
+.hl_header--controls .btn-circle:hover svg,
+.hl_header--controls a.btn:hover i,
+.hl_header--controls a.btn:hover svg {
+  opacity: 1 !important;
+  transform: scale(1.05) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   AI COPILOT BUTTON - Accent Button with Branded Circle
+   ───────────────────────────────────────────────────────────────────────────── */
+#hl_header--copilot-icon {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 
+    0 2px 10px rgba(59, 89, 152, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  border-radius: 10px !important;
+}
+
+#hl_header--copilot-icon::before {
+  display: none !important;
+}
+
+#hl_header--copilot-icon:hover {
+  background: #ffffff !important;
+  box-shadow: 
+    0 4px 16px rgba(59, 89, 152, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+}
+
+#hl_header--copilot-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+#hl_header--copilot-icon svg circle {
+  fill: #3b5998 !important;
+}
+
+#hl_header--copilot-icon svg g path {
+  stroke: #ffffff !important;
+  stroke-width: 1.5 !important;
+  fill: none !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   NOTIFICATIONS BUTTON - Warm Amber Accent
+   ───────────────────────────────────────────────────────────────────────────── */
+#recent_activities-toggle {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 
+    0 2px 8px rgba(245, 158, 11, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+  border-radius: 10px !important;
+}
+
+#recent_activities-toggle::before {
+  display: none !important;
+}
+
+#recent_activities-toggle:hover {
+  background: linear-gradient(135deg, #fcd34d 0%, #fbbf24 100%) !important;
+  box-shadow: 
+    0 4px 14px rgba(245, 158, 11, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+#recent_activities-toggle i {
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15) !important;
+}
+
+#recent_activities-toggle::after {
+  display: none !important;
+}
+
+/* Bell animation on hover */
+@keyframes bellRing {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(8deg); }
+  75% { transform: rotate(-8deg); }
+}
+
+#recent_activities-toggle:hover i {
+  animation: bellRing 0.4s ease-in-out !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   HELP BUTTON - Matching Theme Blue
+   ───────────────────────────────────────────────────────────────────────────── */
+#hl_header--help-icon {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 
+    0 2px 8px rgba(59, 130, 246, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  border-radius: 10px !important;
+}
+
+#hl_header--help-icon::before {
+  display: none !important;
+}
+
+#hl_header--help-icon:hover {
+  background: linear-gradient(135deg, #93c5fd 0%, #60a5fa 100%) !important;
+  box-shadow: 
+    0 4px 14px rgba(59, 130, 246, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+}
+
+#hl_header--help-icon i {
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   POWER DIALER BUTTON - Success Green
+   ───────────────────────────────────────────────────────────────────────────── */
+#template-power-dialer button {
+  background: linear-gradient(135deg, #34d399 0%, #22c55e 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 
+    0 2px 8px rgba(34, 197, 94, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  border-radius: 10px !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  padding: 0 !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.25s ease !important;
+}
+
+#template-power-dialer button:hover {
+  background: linear-gradient(135deg, #4ade80 0%, #34d399 100%) !important;
+  box-shadow: 
+    0 4px 14px rgba(34, 197, 94, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+}
+
+#template-power-dialer button svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: #ffffff !important;
+  stroke-width: 2 !important;
+  fill: none !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CHANGELOG BUTTON - Subtle Glass
+   ───────────────────────────────────────────────────────────────────────────── */
+#canny_logs-toggle {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+}
+
+#canny_logs-toggle::before {
+  display: none !important;
+}
+
+#canny_logs-toggle i {
+  color: #ffffff !important;
+}
+
+/* Changelog notification badge */
+#canny_logs-toggle .Canny_Badge,
+#canny_logs-toggle .Canny_BadgeContainer .Canny_Badge {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+  width: 10px !important;
+  height: 10px !important;
+  min-width: 10px !important;
+  border-radius: 50% !important;
+  position: absolute !important;
+  top: 4px !important;
+  right: 4px !important;
+  border: 2px solid #3d6299 !important;
+  animation: pulse 2s infinite !important;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  50% { opacity: 0.9; box-shadow: 0 0 0 4px rgba(239, 68, 68, 0); }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   PROFILE AVATAR - Matching Sidebar Theme
+   ───────────────────────────────────────────────────────────────────────────── */
+.hl_header--avatar,
+.hl_header--dropdown .dropdown-toggle {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 2px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 10px !important;
+  transition: all 0.25s ease !important;
+  padding: 3px !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.hl_header--avatar:hover,
+.hl_header--dropdown .dropdown-toggle:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Avatar image inside */
+.hl_header--dropdown .avatar,
+.hl_header--avatar .avatar {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+}
+
+.hl_header--dropdown .avatar_img,
+.hl_header--avatar .avatar_img {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #ffffff !important;
+}
+
+.hl_header--dropdown .avatar_img {
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.15),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.15) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DROPDOWN PICKER - Matching Sidebar Location Switcher
+   ───────────────────────────────────────────────────────────────────────────── */
+.hl_header--picker,
+.bootstrap-select.hl_header--picker {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  transition: all 0.25s ease !important;
+  padding: 0.25rem !important;
+}
+
+.hl_header--picker:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.hl_header--picker .dropdown-toggle,
+.hl_header--picker .btn {
+  color: #ffffff !important;
+  background: transparent !important;
+  border: none !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 0.8125rem !important;
+  letter-spacing: 0.01em !important;
+}
+
+.hl_header--picker .filter-option-inner-inner {
+  color: #ffffff !important;
+}
+
+.hl_header--picker .caret,
+.hl_header--picker .bs-caret {
+  color: rgba(255, 255, 255, 0.7) !important;
+  transition: transform 0.2s ease !important;
+}
+
+.hl_header--picker:hover .caret,
+.hl_header--picker:hover .bs-caret {
+  color: #ffffff !important;
+}
+
+/* Translation feedback icon */
+#i18n-feedback {
+  color: rgba(255, 255, 255, 0.6) !important;
+  transition: all 0.2s ease !important;
+}
+
+#i18n-feedback:hover {
+  color: #ffffff !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CHILDCARE MARKETING APP BUTTON
+   
+   ADD THIS JAVASCRIPT TO YOUR GHL CUSTOM CODE:
+   ─────────────────────────────────────────────────────────────────────────────
+   
+   Paste in browser console to test:
+   
+var btn = document.createElement('a');
+btn.id = 'ccm-app-btn';
+btn.href = 'https://app.childcaremarketing.ai/';
+btn.target = '_blank';
+btn.innerHTML = '<i class="fa fa-external-link"></i><span>Access Childcare Marketing App</span>';
+document.querySelector('.hl_header--controls').insertBefore(btn, document.querySelector('.hl_header--controls').firstChild);
+
+   ─────────────────────────────────────────────────────────────────────────────
+   
+   For GHL Custom Code (Body section), use this full script:
+
+<script>
+(function() {
+  var checkInterval = setInterval(function() {
+    var header = document.querySelector('.hl_header--controls');
+    if (header && !document.getElementById('ccm-app-btn')) {
+      var btn = document.createElement('a');
+      btn.id = 'ccm-app-btn';
+      btn.href = 'https://app.childcaremarketing.ai/';
+      btn.target = '_blank';
+      btn.innerHTML = '<i class="fa fa-external-link"></i><span>Access Childcare Marketing App</span>';
+      header.insertBefore(btn, header.firstChild);
+      clearInterval(checkInterval);
+    }
+  }, 1000);
+  setTimeout(function() { clearInterval(checkInterval); }, 30000);
+})();
+</script>
+
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Childcare Marketing App - Premium White Button */
+#ccm-app-btn {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 
+    0 2px 10px rgba(59, 89, 152, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  border-radius: 12px !important;
+  height: 36px !important;
+  padding: 0 1rem 0 0.875rem !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+  margin-right: 0.625rem !important;
+  margin-left: 0 !important;
+  transition: all 0.25s ease !important;
+  text-decoration: none !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  color: #3b5998 !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  z-index: 100 !important;
+  position: relative !important;
+  overflow: visible !important;
+  width: auto !important;
+  min-width: auto !important;
+  max-width: none !important;
+}
+
+#ccm-app-btn:hover {
+  background: #ffffff !important;
+  box-shadow: 
+    0 4px 16px rgba(59, 89, 152, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  color: #2d4a7c !important;
+  text-decoration: none !important;
+}
+
+#ccm-app-btn i {
+  font-size: 0.75rem !important;
+  color: #3b5998 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+  display: inline-block !important;
+  visibility: visible !important;
+  position: static !important;
+  transform: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+#ccm-app-btn:hover i {
+  color: #2d4a7c !important;
+}
+
+#ccm-app-btn span {
+  color: inherit !important;
+  line-height: 1 !important;
+  display: inline-block !important;
+  visibility: visible !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DROPDOWN MENUS - Premium Elevated Card
+   ───────────────────────────────────────────────────────────────────────────── */
+.hl_header--dropdown .dropdown-menu {
+  background: #ffffff !important;
+  border-radius: 14px !important;
+  box-shadow: 
+    0 25px 50px rgba(45, 74, 124, 0.25),
+    0 10px 20px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(59, 89, 152, 0.08) !important;
+  border: none !important;
+  padding: 0.625rem !important;
+  overflow: hidden !important;
+  animation: dropdownSlide 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  margin-top: 0.5rem !important;
+}
+
+@keyframes dropdownSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hl_header--dropdown .dropdown-item {
+  color: #374151 !important;
+  padding: 0.75rem 1rem !important;
+  border-radius: 10px !important;
+  margin: 2px 0 !important;
+  transition: all 0.2s ease !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+}
+
+.hl_header--dropdown .dropdown-item:hover {
+  background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%) !important;
+  color: #3b5998 !important;
+}
+
+.hl_header--dropdown .dropdown-item i {
+  color: #6b7280 !important;
+  transition: all 0.2s ease !important;
+  margin-right: 0.625rem !important;
+}
+
+.hl_header--dropdown .dropdown-item:hover i {
+  color: #3b5998 !important;
+}
+
+.hl_header--dropdown .dropdown-divider {
+  border-color: rgba(59, 89, 152, 0.08) !important;
+  margin: 0.5rem 0.5rem !important;
+}
+
+/* User info card in dropdown */
+.hl_header--dropdown .user-info-card {
+  padding: 1rem !important;
+  background: linear-gradient(135deg, 
+    rgba(59, 89, 152, 0.05) 0%, 
+    rgba(74, 111, 181, 0.08) 100%
+  ) !important;
+  border-radius: 12px !important;
+  margin-bottom: 0.5rem !important;
+  border: 1px solid rgba(59, 89, 152, 0.08) !important;
+}
+
+.hl_header--dropdown .user-info-card .text-gray-900 {
+  color: #1f2937 !important;
+  font-weight: 600 !important;
+}
+
+.hl_header--dropdown .user-info-card .text-xs {
+  color: #6b7280 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   SIDEBAR MENU LABEL RENAMING
+   To rename menu items, uncomment and customize the sections below.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Menu renaming disabled - using default platform names */
